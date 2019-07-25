@@ -1,4 +1,4 @@
-# Histórico de Versionamento
+# Historic
 |Data|Version|
 |----|------|
 |  07-23  |  [Version 1](#version-1)  |
@@ -10,7 +10,7 @@
 
 <p align="Justify"> &emsp;&emsp;It is a technique that seeks to describe the symbols of a language. The main objective to be pursued by the Requirement Engineers is the identification of words or phrases peculiar to the social environment of the application under study.</p>
 
-# Índice  
+# Index  
 
 [Version 1](#version-1)
 
